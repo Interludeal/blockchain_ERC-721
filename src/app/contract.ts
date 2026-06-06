@@ -1,7 +1,7 @@
 import type { Abi } from 'viem'
 
 export const contractAddress =
-  '0xA1f35ae8F31BE719Cb94F16F6d065F2C689f175C' as const
+  '0xF58d856F73D06a182FeFa588B347D1961Dd045d6' as const
 
 /** ERC721 + Enumerable + URIStorage + Ownable + safeMint */
 export const contractABI: Abi = [
@@ -107,6 +107,13 @@ export const contractABI: Abi = [
       { name: 'uri', type: 'string' },
     ],
     outputs: [{ type: 'uint256' }],
+  },
+  {
+    type: 'function',
+    stateMutability: 'nonpayable',
+    name: 'burn',
+    inputs: [{ name: 'tokenId', type: 'uint256' }],
+    outputs: [],
   },
   {
     type: 'function',
